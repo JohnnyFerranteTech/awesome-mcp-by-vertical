@@ -101,6 +101,7 @@ This list answers that. Each vertical gives you the **mature, mostly official** 
 
 | Server | Source | | What it does |
 |---|---|---|---|
+| FairValid | [moonlitnayeem/fairvalid-ai](https://github.com/moonlitnayeem/fairvalid-ai) | `official` | Verify emails, find work contacts with FairMatch and read workspace credits |
 | HubSpot | [HubSpot](https://developers.hubspot.com/) | `official` | CRM read/write: contacts, deals, tickets, analytics |
 | Salesforce | [Salesforce](https://www.salesforce.com/) | `official` | Create/update/delete CRM records |
 | Jira | [Atlassian](https://www.atlassian.com/) | `official` | Project management, issues, sprints |
