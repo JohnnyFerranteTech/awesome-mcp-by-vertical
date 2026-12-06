@@ -106,6 +106,7 @@ This list answers that. Each vertical gives you the **mature, mostly official** 
 | Jira | [Atlassian](https://www.atlassian.com/) | `official` | Project management, issues, sprints |
 | Google Analytics 4 | [Google](https://developers.google.com/analytics) | `community` | GA4 reporting and analytics data |
 | Google Ads | [Google](https://developers.google.com/google-ads/api) | `community` | Campaign management and performance data |
+| Poptin - Email Marketing & Pop Ups | [Poptin MCP](https://developers.poptin.com/docs/mcp) | `official` | Hosted Streamable HTTP with OAuth for drafting email campaigns, building audience segments, and comparing popup and signup form performance. |
 
 ## ☁️ Cloud & Infra
 
