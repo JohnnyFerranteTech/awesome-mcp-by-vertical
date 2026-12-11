@@ -33,7 +33,7 @@ Ver la [versión en inglés](../README.md) para las tablas completas. Cubre:
 - 💬 **Comunicación y Productividad** — Notion, Slack, Linear, Google Workspace
 - 🔎 **Búsqueda y Web** — Brave Search, Playwright, Fetch, Tavily, Exa
 - 🛒 **Retail y E-commerce** — Shopify (Storefront / Admin / Dev)
-- 📈 **Marketing y CRM** — HubSpot, Salesforce, Jira, Google Analytics, Google Ads
+- 📈 **Marketing y CRM** — HubSpot, Lead Scorer, Salesforce, Jira, Google Analytics, Google Ads
 - ☁️ **Cloud e Infra** — AWS, Cloudflare, Azure, Vercel
 
 ## Cómo usarla

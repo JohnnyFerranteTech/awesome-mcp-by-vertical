@@ -13,7 +13,7 @@
 - Communication & Productivity: Notion, Slack, Linear, Google Workspace
 - Search & Web: Brave Search, Playwright, Fetch, Tavily, Exa
 - Retail & E-commerce: Shopify (Storefront / Admin / Dev)
-- Marketing & CRM: HubSpot, Salesforce, Jira, Google Analytics, Google Ads
+- Marketing & CRM: HubSpot, Lead Scorer, Salesforce, Jira, Google Analytics, Google Ads
 - Cloud & Infra: AWS, Cloudflare, Azure, Vercel
 
 ## Common questions this repo answers
