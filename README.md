@@ -106,6 +106,7 @@ This list answers that. Each vertical gives you the **mature, mostly official** 
 | Jira | [Atlassian](https://www.atlassian.com/) | `official` | Project management, issues, sprints |
 | Google Analytics 4 | [Google](https://developers.google.com/analytics) | `community` | GA4 reporting and analytics data |
 | Google Ads | [Google](https://developers.google.com/google-ads/api) | `community` | Campaign management and performance data |
+| LinkedCamp | [LinkedCamp](https://www.linkedcamp.com/mcp) | `official` | LinkedIn and email outreach from an AI assistant: campaigns, sequences, leads, unified inbox and reports |
 
 ## ☁️ Cloud & Infra
 
