@@ -88,6 +88,7 @@ This list answers that. Each vertical gives you the **mature, mostly official** 
 | Fetch | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | `official` | Fetch a URL and convert it to Markdown |
 | Tavily | [tavily.com](https://tavily.com/) | `official` | Search API optimized for research + citations |
 | Exa | [exa.ai](https://exa.ai/) | `official` | Semantic, AI-first web search |
+| SerpMCP | [AceDataCloud/SerpMCP](https://github.com/AceDataCloud/SerpMCP) | `official` | Google web, image and news results with country and language filters via the metered Ace Data Cloud API |
 
 ## 🛒 Retail & E-commerce
 
