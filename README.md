@@ -106,6 +106,7 @@ This list answers that. Each vertical gives you the **mature, mostly official** 
 | Jira | [Atlassian](https://www.atlassian.com/) | `official` | Project management, issues, sprints |
 | Google Analytics 4 | [Google](https://developers.google.com/analytics) | `community` | GA4 reporting and analytics data |
 | Google Ads | [Google](https://developers.google.com/google-ads/api) | `community` | Campaign management and performance data |
+| B2B Influencers | [B2B Influencers](https://b2binfluencer.marketing/for-agents/) | `official` | Find B2B creators, newsletters and podcasts by topic and check past sponsor mentions |
 
 ## ☁️ Cloud & Infra
 
