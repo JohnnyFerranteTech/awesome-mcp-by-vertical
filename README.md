@@ -106,6 +106,7 @@ This list answers that. Each vertical gives you the **mature, mostly official** 
 | Jira | [Atlassian](https://www.atlassian.com/) | `official` | Project management, issues, sprints |
 | Google Analytics 4 | [Google](https://developers.google.com/analytics) | `community` | GA4 reporting and analytics data |
 | Google Ads | [Google](https://developers.google.com/google-ads/api) | `community` | Campaign management and performance data |
+| Overdrive Lab Agent | [Overdrive Lab](https://overdrivelab.com/agents) | `official` | Hosted MCP for drafting, reviewing and scheduling organic social posts. OAuth and paid plan required. |
 
 ## ☁️ Cloud & Infra
 
