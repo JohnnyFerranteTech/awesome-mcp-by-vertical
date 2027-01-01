@@ -106,6 +106,7 @@ This list answers that. Each vertical gives you the **mature, mostly official** 
 | Jira | [Atlassian](https://www.atlassian.com/) | `official` | Project management, issues, sprints |
 | Google Analytics 4 | [Google](https://developers.google.com/analytics) | `community` | GA4 reporting and analytics data |
 | Google Ads | [Google](https://developers.google.com/google-ads/api) | `community` | Campaign management and performance data |
+| OCTER Ads MCP | [OCTER](https://ads-mcp.octer.ai/en/ads-mcp) | `official` | Compare spend and conversions across ad accounts and manage campaigns with separate write access |
 
 ## ☁️ Cloud & Infra
 
