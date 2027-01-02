@@ -101,6 +101,7 @@ This list answers that. Each vertical gives you the **mature, mostly official** 
 
 | Server | Source | | What it does |
 |---|---|---|---|
+| Coherta | [Coherta/cursor](https://github.com/Coherta/cursor) | `official` | Review sales campaigns, lead lists and LinkedIn post engagement in a connected Coherta workspace. |
 | HubSpot | [HubSpot](https://developers.hubspot.com/) | `official` | CRM read/write: contacts, deals, tickets, analytics |
 | Salesforce | [Salesforce](https://www.salesforce.com/) | `official` | Create/update/delete CRM records |
 | Jira | [Atlassian](https://www.atlassian.com/) | `official` | Project management, issues, sprints |
